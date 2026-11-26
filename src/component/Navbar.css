@@ -1,0 +1,25 @@
+.shop-navbar {
+    display: flex;
+    flex-wrap: nowrap;
+    width: 100%;
+    gap: 25px;
+}
+.navbar .nav-link{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+  
+   
+}
+.search-box{
+    border: 1px solid black;
+    border-radius: 9999px;
+}
+
+.search-btn {
+    background-color: #0ee3cb;
+    margin-left: -31px;
+    border: 1px solid black;
+    border-radius: 0 12px 12px 0;
+}
